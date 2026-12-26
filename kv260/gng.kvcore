@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Gng
+id=gng
+name=Gng (MiSTer KV260)
+category=Arcade
+description=Upstream MiSTer-devel Gng core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-gng/mister_gng_kv260.bit.bin
+dtbo=/lib/firmware/mister-gng/mister_gng_kv260.dtbo
+overlay=mister-gng
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core gng
+hps_daemon=1
+hps_base=0x80000000
+config_section=gng
+nvram_dir=/media/fat/config/nvram/gng
+enabled=1

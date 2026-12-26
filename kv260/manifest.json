@@ -1,0 +1,23 @@
+{
+  "core_id": "gng",
+  "krister_repo": "https://github.com/KriSTer-devel/Arcade-1942_KriSTer",
+  "name": "1942",
+  "category": "Arcade",
+  "upstream_repo": "https://github.com/MiSTer-devel/Arcade-1942_MiSTer.git",
+  "upstream_commit": "371de1451ef47a65d97cffd6e67e6c402144f582",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_gng_kv260.tcl",
+  "rtl_file_count": 9,
+  "pll": {
+    "vco_mhz": 900.0,
+    "err_pct": 0.0,
+    "mult_f": 18.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 37.5,
+    "clk1_divide": 38,
+    "clk2_divide": 38
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "256x224 @ 59.64 Hz (upright --rotate 3), AXI_ERR=0"
+}
